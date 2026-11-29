@@ -13,6 +13,7 @@
 </p>
 
 <p align="left">
+  <a href="https://linktr.ee/BattleCatsRoblox"><img src="https://img.shields.io/badge/TEOC-%2343E55E.svg?style=for-the-badge&logo=linktree&logoColor=black" alt="TEOC Linktree"></a>
   <a href="https://www.tiktok.com/@rttemka31_paws"><img src="https://img.shields.io/badge/TikTok-%23000000.svg?style=for-the-badge&logo=TikTok&logoColor=white" alt="TikTok"></a>
   <a href="https://discord.com/users/994279170110656623"><img src="https://img.shields.io/badge/Discord-%235865F2.svg?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
   <a href="https://steamcommunity.com/profiles/76561199258211130"><img src="https://img.shields.io/badge/Steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white" alt="Steam"></a>
