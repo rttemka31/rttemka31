@@ -1,5 +1,5 @@
 <p align="left">
-  <img src="static/banner.webp" alt="banner" width=100%>
+  <img src="static/banner_fire.webp" alt="banner" width=100%>
 </p>
 
 <p align="left">
