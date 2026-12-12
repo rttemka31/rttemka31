@@ -3,10 +3,16 @@
 </p>
 
 <p align="left">
-  <img src="static/title.svg" alt="hello" width=26%>
+  <img src="static/title.svg" alt="hello" width=25%>
 </p>
 
 # i'm rttemka31
+
+<h3>
+Backend & Python developer<br>
+3D artist<br>
+Creator of <a href="https://linktr.ee/BattleCatsRoblox">TEOC</a>
+</h3>
 
 <p align="left">
   <img src="static/socials.svg" alt="my socials" width=23%>
