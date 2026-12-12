@@ -8,11 +8,9 @@
 
 # i'm rttemka31
 
-<h3>
-Backend & Python developer<br>
-3D artist<br>
-Creator of <a href="https://linktr.ee/BattleCatsRoblox">TEOC</a>
-</h3>
+<p align="left">
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=26&duration=2800&pause=1200&color=F97316&vCenter=true&width=520&height=40&lines=Backend+%26+Python+developer;3D+artist+in+Blender;Creator+of+TEOC+%F0%9F%90%BE" alt="Backend & Python developer, 3D artist, Creator of TEOC">
+</p>
 
 <p align="left">
   <img src="static/socials.svg" alt="my socials" width=23%>
