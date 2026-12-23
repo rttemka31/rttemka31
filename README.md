@@ -3,7 +3,7 @@
 </p>
 
 <p align="left">
-  <img src="static/title_v2.svg" alt="hello" width=20%>
+  <img src="static/title_v2.svg" alt="hello" width=21%>
 </p>
 
 # i'm rttemka31
@@ -15,7 +15,7 @@ Creator of <a href="https://linktr.ee/BattleCatsRoblox">TEOC</a>
 </h3>
 
 <p align="left">
-  <img src="static/socials_v2.svg" alt="my socials" width=18%>
+  <img src="static/socials_v2.svg" alt="my socials" width=19%>
 </p>
 
 <p align="left">
@@ -25,7 +25,7 @@ Creator of <a href="https://linktr.ee/BattleCatsRoblox">TEOC</a>
 </p>
 
 <p align="left">
-  <img src="static/arsenal_v2.svg" alt="my socials" width=18%>
+  <img src="static/arsenal_v2.svg" alt="my socials" width=19%>
 </p>
 
 <p align="left">
