@@ -9,7 +9,7 @@
 # i'm rttemka31
 
 <h3>
-Backend & Python developer<br>
+Python Backend Developer<br>
 3D artist<br>
 Creator of <a href="https://linktr.ee/BattleCatsRoblox">TEOC</a>
 </h3>
