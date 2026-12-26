@@ -11,7 +11,6 @@
 <h3>
 Python Backend Developer<br>
 3D artist<br>
-Creator of <a href="https://linktr.ee/BattleCatsRoblox">TEOC</a>
 </h3>
 
 <p align="left">
